@@ -1,0 +1,2401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0C0A0F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Para Dani ❤️</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --deep: #0C0A0F;
+      --night: #151219;
+      --dusk: #1E1A24;
+      --shadow: #2A2433;
+      --gold: #C8A96E;
+      --gold-light: #D4BC8A;
+      --gold-glow: #E8D5A3;
+      --amber: #A67C52;
+      --rose-gold: #B8937A;
+      --text-primary: #E8E0D4;
+      --text-secondary: #B8AFA3;
+      --text-dim: #6B6360;
+      --text-emphasis: #C8A96E;
+      --cream: #F2EBE0;
+      --ocean-deep: #1A2A3A;
+      --ocean-mid: #2B4A5A;
+      --ocean-light: #4A7A8A;
+      --earth: #3E2E22;
+      --petal: #F5EDE3;
+      --ch2-bg: #F2EBE0;
+      --ch2-text: #3E3832;
+      --ch2-heading: #1E1A24;
+      --ch2-accent: #A67C52;
+      --ch2-stem: #6B7F5A;
+      --ch2-leaf: #7A8F6A;
+      --ch2-soil: #8B7B6B;
+      --text-xs: clamp(.6875rem, .65rem + .2vw, .75rem);
+      --text-sm: clamp(.8125rem, .75rem + .3vw, .9375rem);
+      --text-base: clamp(1rem, .925rem + .4vw, 1.125rem);
+      --text-md: clamp(1.125rem, 1rem + .6vw, 1.3125rem);
+      --text-lg: clamp(1.5rem, 1.25rem + 1.2vw, 2rem);
+      --text-xl: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+      --text-2xl: clamp(2.5rem, 1.75rem + 3.5vw, 5rem);
+      --text-3xl: clamp(3.5rem, 2rem + 5vw, 7rem);
+      --vh: 1vh;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+    
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-weight: 300;
+      font-size: var(--text-base);
+      line-height: 1.8;
+      color: var(--text-primary);
+      background-color: var(--deep);
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+      touch-action: manipulation;
+    }
+    
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+    }
+    
+    p {
+      max-width: min(85vw, 520px);
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+      padding: 0 24px;
+    }
+    
+    ::selection {
+      background: rgba(200, 169, 110, .3);
+      color: var(--text-primary);
+    }
+    
+    ::-webkit-scrollbar { display: none; }
+    
+    .chapter {
+      min-height: calc(var(--vh, 1vh) * 100);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 60px 0;
+      contain: layout style paint;
+    }
+    
+    .chapter-content {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 6%, #000 94%, transparent 100%);
+      mask-image: linear-gradient(to bottom, transparent 0%, #000 6%, #000 94%, transparent 100%);
+    }
+    
+    /* Atmospheric Layers */
+    .grain {
+      position: fixed; top: -50%; left: -50%; width: 200%; height: 200%;
+      z-index: 1; pointer-events: none; opacity: .025; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      will-change: opacity;
+    }
+    
+    .vignette {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 2; pointer-events: none;
+      background: radial-gradient(ellipse at center, transparent 50%, rgba(12, 10, 15, .4) 100%);
+    }
+    
+    .light-bleed {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 1; pointer-events: none;
+      background: radial-gradient(circle at 40% 30%, rgba(232, 213, 163, .02), transparent 60%);
+      animation: lightDrift 30s ease-in-out infinite;
+    }
+    
+    @keyframes lightDrift {
+      0%, 100% { transform: translate(0, 0); }
+      25% { transform: translate(15px, -10px); }
+      50% { transform: translate(-10px, 15px); }
+      75% { transform: translate(10px, 5px); }
+    }
+    
+    /* Preloader */
+    .preloader {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 9999; background: var(--deep);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      transition: transform 1s cubic-bezier(.76, 0, .24, 1);
+    }
+    
+    .preloader.done { transform: translateY(-100%); }
+    
+    .preloader-circle {
+      width: 80px; height: 80px; border-radius: 50%;
+      border: 1px solid var(--text-secondary);
+      position: relative; margin-bottom: 40px;
+    }
+    
+    .preloader-circle svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    
+    .preloader-circle circle {
+      fill: none; stroke: var(--text-secondary); stroke-width: 1;
+      stroke-dasharray: 251; stroke-dashoffset: 251;
+      transition: stroke-dashoffset 3s linear;
+    }
+    
+    .preloader-circle.animate circle { stroke-dashoffset: 0; }
+    
+    .preloader-circle .glow {
+      position: absolute; inset: 0; border-radius: 50%; opacity: 0;
+      background: radial-gradient(circle, rgba(232, 213, 163, .15), transparent);
+      transition: opacity .8s;
+    }
+    
+    .preloader-text {
+      font-family: 'Inter', sans-serif; font-weight: 300; font-size: var(--text-sm);
+      color: var(--text-secondary); opacity: 0; transition: opacity .6s;
+      text-align: center; min-height: 24px;
+    }
+    
+    /* Progress Tracker */
+    .progress-track {
+      position: fixed; left: 12px; top: 50%; transform: translateY(-50%);
+      z-index: 100; display: flex; flex-direction: column; align-items: center; gap: 0;
+    }
+    
+    .progress-line {
+      width: 1px; height: 30vh;
+      background: linear-gradient(to bottom, rgba(232, 224, 212, .06), rgba(232, 224, 212, .06));
+      position: relative;
+    }
+    
+    .progress-fill {
+      position: absolute; top: 0; left: 0; width: 100%; height: 0%;
+      background: rgba(200, 169, 110, .3); transition: height .5s;
+    }
+    
+    .progress-dot {
+      width: 5px; height: 5px; border-radius: 50%;
+      background: rgba(232, 224, 212, .08); transition: all .5s; flex-shrink: 0;
+    }
+    
+    .progress-dot.active {
+      background: rgba(200, 169, 110, .3);
+      box-shadow: 0 0 6px rgba(200, 169, 110, .15);
+    }
+    
+    /* Chapter 1 */
+    .ch1-dot {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 213, 163, .3), transparent 70%);
+      cursor: pointer; position: relative;
+      animation: dotPulse 1.5s ease-in-out infinite;
+      -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+    }
+    
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    
+    .ch1-hint {
+      font-size: var(--text-xs); color: var(--text-dim); opacity: .25;
+      margin-top: 20px; letter-spacing: .15em; text-transform: uppercase;
+    }
+    
+    .ch1-ring {
+      position: absolute; border-radius: 50%; border: 1px solid var(--text-primary);
+      pointer-events: none; animation: ringExpand .6s ease-out forwards;
+    }
+    
+    @keyframes ringExpand {
+      from { width: 0; height: 0; opacity: .8; }
+      to { width: 300px; height: 300px; opacity: 0; }
+    }
+    
+    .ch1-crack {
+      position: absolute; height: 1px; background: var(--gold-glow);
+      transform-origin: left center; animation: crackGrow .4s ease-out forwards;
+      pointer-events: none;
+    }
+    
+    @keyframes crackGrow {
+      from { width: 0; opacity: 1; }
+      to { width: 120px; opacity: .3; }
+    }
+    
+    .ch1-fragment {
+      position: absolute; background: var(--deep); pointer-events: none;
+      animation: fragmentFly 1s ease-out forwards;
+    }
+    
+    @keyframes fragmentFly {
+      to { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)); }
+    }
+    
+    .ch1-particle {
+      position: absolute; width: 3px; height: 3px; border-radius: 50%;
+      background: var(--text-primary); pointer-events: none;
+      animation: particleDrift 1.5s ease-out forwards;
+    }
+    
+    @keyframes particleDrift {
+      0% { opacity: .8; transform: translate(0, 0) scale(1); }
+      100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0); }
+    }
+    
+    .ch1-reveal { opacity: 0; transition: opacity 1s ease; }
+    .ch1-reveal.show { opacity: 1; }
+    
+    .ch1-subtitle {
+      font-family: 'Inter', sans-serif; font-weight: 300; font-size: var(--text-xs);
+      color: var(--text-secondary); letter-spacing: .15em;
+      text-transform: uppercase; margin-bottom: 16px;
+    }
+    
+    .ch1-title {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300;
+      font-size: var(--text-2xl); color: var(--text-primary); letter-spacing: -.02em;
+    }
+    
+    .scroll-cue {
+      opacity: 0; transition: opacity 1s; display: flex; flex-direction: column;
+      align-items: center; gap: 6px; margin-top: 40px; color: var(--text-dim);
+    }
+    
+    .scroll-cue.show { opacity: .2; }
+    .scroll-cue span { font-size: var(--text-xs); letter-spacing: .1em; }
+    
+    .scroll-chevron {
+      width: 16px; height: 16px; border-right: 1px solid var(--text-dim);
+      border-bottom: 1px solid var(--text-dim); transform: rotate(45deg);
+      animation: chevronBob 2s ease-in-out infinite;
+    }
+    
+    @keyframes chevronBob {
+      0%, 100% { transform: translateY(0) rotate(45deg); }
+      50% { transform: translateY(5px) rotate(45deg); }
+    }
+    
+    /* Chapter 2 */
+    #chapter-2 { min-height: calc(var(--vh, 1vh) * 130); }
+    
+    .ch2-garden {
+      position: relative; width: min(90vw, 400px); height: 350px; margin: 0 auto;
+    }
+    
+    .ch2-soil {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 15%;
+      background: linear-gradient(to bottom, var(--ch2-soil), #7A6B5B);
+      border-radius: 0 0 8px 8px; opacity: .6;
+    }
+    
+    .ch2-seed {
+      width: 30px; height: 30px; border-radius: 50%; background: var(--earth);
+      position: absolute; cursor: pointer; box-shadow: inset 0 2px 4px rgba(0, 0, 0, .3);
+      animation: seedPulse 2s ease-in-out infinite; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; z-index: 5;
+    }
+    
+    @keyframes seedPulse {
+      0%, 100% { box-shadow: inset 0 2px 4px rgba(0, 0, 0, .3), 0 0 8px rgba(166, 124, 82, .08); }
+      50% { box-shadow: inset 0 2px 4px rgba(0, 0, 0, .3), 0 0 15px rgba(166, 124, 82, .15); }
+    }
+    
+    .ch2-seed.planted { animation: none; transform: scale(0); pointer-events: none; transition: transform .2s; }
+    
+    .ch2-rose {
+      position: absolute; bottom: 15%; pointer-events: none;
+      display: flex; flex-direction: column; align-items: center;
+    }
+    
+    .ch2-stem {
+      width: 2px; background: var(--ch2-stem); transform-origin: bottom center;
+      height: 0; transition: height .6s cubic-bezier(.33, 1, .68, 1);
+    }
+    
+    .ch2-bloom {
+      position: relative; width: 30px; height: 30px; transform: scale(0);
+      transition: transform .6s cubic-bezier(.34, 1.56, .64, 1);
+    }
+    
+    .ch2-bloom.open { transform: scale(1); }
+    
+    .ch2-petal {
+      position: absolute; width: 14px; height: 14px; background: var(--petal);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; transform-origin: center bottom;
+    }
+    
+    .ch2-leaf {
+      position: absolute; width: 10px; height: 6px; background: var(--ch2-leaf);
+      border-radius: 50%; transform-origin: right center;
+    }
+    
+    .ch2-text-area { text-align: center; margin-top: 40px; opacity: 0; transition: opacity 1s; }
+    .ch2-text-area.show { opacity: 1; }
+    
+    .ch2-text-area h2 { font-size: var(--text-xl); color: var(--ch2-heading); margin-bottom: 24px; }
+    .ch2-text-area p { color: var(--ch2-text); max-width: min(85vw, 500px); }
+    
+    .ch2-hint {
+      font-family: 'Cormorant Garamond', serif; font-style: italic;
+      font-size: var(--text-xs); color: var(--ch2-accent); opacity: .2;
+      margin-top: 10px; transition: opacity .5s;
+    }
+    
+    .falling-petal {
+      position: absolute; width: 8px; height: 8px; background: var(--petal);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; pointer-events: none;
+      animation: petalFall 3s ease-in forwards; opacity: .7;
+    }
+    
+    @keyframes petalFall {
+      0% { transform: translateY(0) rotate(0deg) translateX(0); }
+      100% { transform: translateY(200px) rotate(180deg) translateX(-40px); opacity: 0; }
+    }
+    
+    /* Chapter 3 */
+    .ch3-bowl {
+      width: 160px; height: 160px; border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #5A4A3A, var(--earth));
+      border: 3px solid var(--amber); position: relative; cursor: default;
+      overflow: hidden; transition: transform .3s;
+    }
+    
+    .ch3-bowl-inner {
+      position: absolute; inset: 8px; border-radius: 50%;
+      background: var(--earth); transition: background 1s;
+    }
+    
+    .ch3-ingredient {
+      width: 30px; height: 30px; border-radius: 50%; position: absolute; cursor: pointer;
+      box-shadow: 0 0 12px rgba(200, 169, 110, .12);
+      animation: ingredientFloat 3s ease-in-out infinite;
+      touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 5;
+    }
+    
+    @keyframes ingredientFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    
+    .ch3-ingredient.used { animation: ingredientArc .6s ease-in forwards; }
+    
+    @keyframes ingredientArc {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(.3); opacity: 0; }
+    }
+    
+    .ch3-splash {
+      position: absolute; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--amber); pointer-events: none; animation: splashUp .4s ease-out forwards;
+    }
+    
+    @keyframes splashUp {
+      0% { transform: translateY(0) scale(1); opacity: .8; }
+      100% { transform: translateY(-30px) scale(0); opacity: 0; }
+    }
+    
+    .ch3-brigadeiro {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #6B4A30, var(--earth));
+      position: absolute; transform: scale(0);
+      transition: transform .4s cubic-bezier(.34, 1.56, .64, 1);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .3);
+    }
+    
+    .ch3-brigadeiro.show { transform: scale(1); }
+    
+    .ch3-brigadeiro::after {
+      content: ''; position: absolute; inset: 3px; border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, rgba(245, 237, 227, .3), transparent);
+    }
+    
+    .ch3-sprinkle {
+      position: absolute; width: 2px; height: 2px; border-radius: 50%;
+      background: var(--gold-light);
+    }
+    
+    .ch3-line {
+      stroke: var(--gold); stroke-width: .5; fill: none; opacity: .4;
+      stroke-dasharray: 200; stroke-dashoffset: 200; transition: stroke-dashoffset 1s;
+    }
+    
+    .ch3-line.drawn { stroke-dashoffset: 0; }
+    
+    .ch3-text-area { text-align: center; margin-top: 40px; opacity: 0; transition: opacity 1s; }
+    .ch3-text-area.show { opacity: 1; }
+    .ch3-text-area h2 { font-size: var(--text-xl); color: var(--text-primary); margin-bottom: 24px; }
+    .ch3-hint { font-size: var(--text-xs); color: var(--text-dim); margin-top: 12px; opacity: .2; transition: opacity .5s; }
+    
+    /* Chapter 4 */
+    #chapter-4 { overflow: hidden; }
+    
+    .ch4-ocean {
+      position: relative; width: 100%; height: calc(var(--vh, 1vh) * 100);
+      display: flex; align-items: center; justify-content: center;
+    }
+    
+    .ch4-shore {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 18%;
+      background: linear-gradient(to bottom, var(--ch2-soil), #5A4A3A); opacity: .5;
+    }
+    
+    .ch4-stone {
+      width: 25px; height: 25px; border-radius: 50%; background: var(--ocean-mid);
+      position: absolute; cursor: pointer; opacity: .5;
+      animation: stonePulse 2.5s ease-in-out infinite; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; z-index: 10;
+    }
+    
+    @keyframes stonePulse {
+      0%, 100% { opacity: .4; }
+      50% { opacity: .65; }
+    }
+    
+    .ch4-ripple {
+      position: absolute; border-radius: 50%; border: 1px solid rgba(232, 224, 212, .2);
+      pointer-events: none; animation: rippleOut var(--dur, 1s) ease-out forwards;
+    }
+    
+    @keyframes rippleOut {
+      from { width: 0; height: 0; opacity: .6; }
+      to { width: var(--size, 200px); height: var(--size, 200px); opacity: 0; }
+    }
+    
+    .ch4-wave {
+      position: absolute; left: -5%; width: 110%; height: 3px;
+      background: linear-gradient(90deg, transparent, var(--wave-color, var(--ocean-mid)), transparent);
+      pointer-events: none; opacity: 0; transition: opacity 1.5s;
+    }
+    
+    .ch4-wave.show {
+      opacity: .3; animation: waveMove var(--speed, 8s) ease-in-out infinite alternate;
+    }
+    
+    @keyframes waveMove {
+      0% { transform: translateX(-3%); }
+      100% { transform: translateX(3%); }
+    }
+    
+    .ch4-spray {
+      position: absolute; width: 2px; height: 2px; border-radius: 50%;
+      background: var(--text-primary); pointer-events: none; opacity: 0;
+      animation: sprayUp 2s ease-out forwards;
+    }
+    
+    @keyframes sprayUp {
+      0% { opacity: .3; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-80px); }
+    }
+    
+    .ch4-text-area {
+      position: absolute; z-index: 15; text-align: center; opacity: 0;
+      transition: opacity 1.5s; padding: 0 24px;
+    }
+    
+    .ch4-text-area.show { opacity: 1; }
+    .ch4-title {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--text-3xl);
+      color: var(--text-primary); letter-spacing: .02em; margin-bottom: 30px;
+    }
+    
+    .ch4-hint {
+      font-size: var(--text-xs); color: var(--text-dim); opacity: .2;
+      position: absolute; z-index: 15;
+    }
+    
+    /* Chapter 5 */
+    .ch5-sun {
+      width: 120px; height: 120px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 213, 163, .05), transparent 70%);
+      position: relative; cursor: pointer; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; transition: all .3s;
+    }
+    
+    .ch5-ray {
+      position: absolute; top: 50%; left: 50%; width: 0; height: 2px;
+      background: linear-gradient(90deg, rgba(232, 213, 163, .3), transparent);
+      transform-origin: left center; transition: width 1s; pointer-events: none;
+    }
+    
+    .ch5-road {
+      position: absolute; bottom: 20%; left: 50%; transform: translateX(-50%);
+      pointer-events: none; opacity: 0; transition: opacity 1s;
+    }
+    
+    .ch5-road-line {
+      width: 1px; height: 0; background: var(--text-dim); position: absolute;
+      transform-origin: bottom center; transition: height 1s;
+    }
+    
+    .ch5-dust {
+      position: absolute; width: 2px; height: 2px; border-radius: 50%;
+      background: var(--gold); pointer-events: none; animation: dustFloat 4s linear forwards; opacity: 0;
+    }
+    
+    @keyframes dustFloat {
+      0% { opacity: .4; transform: translateX(0); }
+      100% { opacity: 0; transform: translateX(calc(var(--dir, 1) * 80px)); }
+    }
+    
+    .ch5-text-area { text-align: center; margin-top: 40px; opacity: 0; transition: opacity 1.2s; }
+    .ch5-text-area.show { opacity: 1; }
+    .ch5-text-area h2 { font-size: var(--text-xl); color: var(--text-primary); margin-bottom: 24px; }
+    .ch5-text-area p { color: var(--gold-light); text-shadow: 0 0 20px rgba(232, 213, 163, .15); }
+    .ch5-hint { font-size: var(--text-xs); color: var(--text-dim); opacity: .2; margin-top: 12px; transition: opacity .5s; }
+    
+    /* Chapter 6 */
+    .ch6-cards { display: flex; flex-direction: column; gap: 20px; align-items: center; }
+    
+    .ch6-card {
+      width: min(85vw, 300px); padding: 18px 24px; background: rgba(255, 255, 255, .03);
+      border: 1px solid rgba(200, 169, 110, .08); border-radius: 4px; cursor: pointer;
+      transition: all .6s cubic-bezier(.33, 1, .68, 1); overflow: hidden;
+      touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+      text-align: center; position: relative;
+    }
+    
+    .ch6-card-label {
+      font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: var(--text-sm);
+      color: var(--text-secondary); letter-spacing: .02em; transition: all .4s;
+    }
+    
+    .ch6-card.open {
+      width: min(92vw, 360px); padding: 30px 24px;
+      border-color: rgba(200, 169, 110, .15); background: rgba(255, 255, 255, .04);
+    }
+    
+    .ch6-card.open .ch6-card-label { margin-bottom: 20px; color: var(--gold); font-size: var(--text-md); }
+    
+    .ch6-card-text { max-height: 0; overflow: hidden; opacity: 0; transition: all .8s cubic-bezier(.33, 1, .68, 1); }
+    .ch6-card.open .ch6-card-text { max-height: 300px; opacity: 1; }
+    
+    .ch6-card-text p {
+      font-size: var(--text-base); color: var(--text-primary); line-height: 1.8;
+      text-shadow: 0 0 1px rgba(232, 224, 212, .15); padding: 0; max-width: 100%;
+    }
+    
+    .ch6-final { text-align: center; margin-top: 40px; opacity: 0; transition: opacity 1s; }
+    .ch6-final.show { opacity: 1; }
+    
+    .ch6-final span {
+      font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: var(--text-md);
+      color: var(--gold); display: inline-block; opacity: 0; transform: translateY(8px);
+      transition: all .5s;
+    }
+    
+    .ch6-final span.show { opacity: 1; transform: translateY(0); }
+    
+    /* Chapter 7 */
+    #chapter-7 { min-height: calc(var(--vh, 1vh) * 160); }
+    
+    .ch7-space {
+      position: relative; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; min-height: calc(var(--vh, 1vh) * 100);
+    }
+    
+    .ch7-spark {
+      width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;
+      cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+      position: relative; z-index: 10;
+    }
+    
+    .ch7-spark-dot {
+      width: 2px; height: 2px; border-radius: 50%; background: var(--text-primary);
+      animation: sparkFlicker 1.5s ease-in-out infinite;
+    }
+    
+    @keyframes sparkFlicker {
+      0%, 100% { opacity: .3; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.5); }
+    }
+    
+    .ch7-candle-body {
+      width: 4px; height: 0; background: var(--petal); opacity: .3;
+      margin-top: 2px; transition: all .5s; border-radius: 1px;
+    }
+    
+    .ch7-flame {
+      width: 0; height: 0; background: linear-gradient(to top, var(--rose-gold), var(--amber), var(--gold));
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; position: absolute;
+      bottom: 100%; left: 50%; transform: translateX(-50%); transition: all .5s;
+    }
+    
+    .ch7-flame.lit { animation: flameFlicker 1.2s ease-in-out infinite; }
+    
+    @keyframes flameFlicker {
+      0%, 100% { transform: translateX(-50%) scaleY(1) rotate(-1deg); }
+      33% { transform: translateX(-50%) scaleY(.92) rotate(2deg); }
+      66% { transform: translateX(-50%) scaleY(1.08) rotate(-2deg); }
+    }
+    
+    .ch7-glow {
+      position: absolute; width: 0; height: 0; border-radius: 50%;
+      background: radial-gradient(circle, rgba(200, 169, 110, .08), transparent);
+      transition: all 1s; pointer-events: none; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    }
+    
+    .ch7-label {
+      font-size: var(--text-xs); color: var(--gold); letter-spacing: .15em;
+      text-transform: uppercase; opacity: 0; margin-top: 20px; transition: opacity .8s;
+    }
+    
+    .ch7-hint { font-size: var(--text-xs); color: var(--gold); opacity: .25; margin-top: 12px; transition: opacity .5s; }
+    
+    .ch7-text-area { text-align: center; margin-top: 40px; width: 100%; max-width: min(85vw, 520px); }
+    
+    .ch7-line {
+      opacity: 0; transform: translateY(8px); transition: all 1s; margin-bottom: 4px;
+      font-size: var(--text-base); color: var(--text-primary); line-height: 1.8;
+      text-shadow: 0 0 1px rgba(232, 224, 212, .15); padding: 0 24px;
+    }
+    
+    .ch7-line.show { opacity: 1; transform: translateY(0); }
+    .ch7-line.emphasis { font-weight: 400; font-size: var(--text-md); }
+    
+    .ch7-line.final {
+      font-family: 'Cormorant Garamond', serif; font-style: italic;
+      font-size: var(--text-md); color: var(--gold-light);
+    }
+    
+    /* Chapter 8 */
+    #chapter-8 { min-height: calc(var(--vh, 1vh) * 140); }
+    
+    .ch8-blocks { display: flex; flex-direction: column; gap: 14px; align-items: center; position: relative; }
+    
+    .ch8-block {
+      padding: 14px 28px; background: rgba(42, 36, 51, .8); border-radius: 4px;
+      cursor: pointer; position: relative; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; box-shadow: 0 4px 15px rgba(0, 0, 0, .3);
+      transition: all .3s;
+    }
+    
+    .ch8-block-text { font-size: var(--text-sm); color: var(--text-dim); text-align: center; }
+    
+    .ch8-block.cracked::before, .ch8-block.cracked::after {
+      content: ''; position: absolute; background: var(--text-primary); pointer-events: none;
+    }
+    
+    .ch8-block.cracked::before { width: 70%; height: 1px; top: 35%; left: 15%; transform: rotate(-8deg); }
+    .ch8-block.cracked::after { width: 50%; height: 1px; top: 65%; left: 25%; transform: rotate(12deg); }
+    
+    .ch8-fragment {
+      position: absolute; background: var(--shadow); pointer-events: none;
+      animation: fragFly .8s ease-out forwards;
+    }
+    
+    @keyframes fragFly {
+      to { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)); }
+    }
+    
+    .ch8-truth {
+      font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: var(--text-xl);
+      color: var(--gold); text-align: center; opacity: 0; transform: scale(.8);
+      transition: all .6s; padding: 0 20px; letter-spacing: -.02em;
+    }
+    
+    .ch8-truth.show { opacity: 1; transform: scale(1); }
+    
+    .ch8-burst {
+      position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--gold);
+      pointer-events: none; animation: burstOut .8s ease-out forwards;
+    }
+    
+    @keyframes burstOut {
+      0% { opacity: 1; transform: translate(0, 0) scale(1); }
+      100% { opacity: 0; transform: translate(var(--bx), var(--by)) scale(0); }
+    }
+    
+    .ch8-text-area { text-align: center; margin-top: 50px; opacity: 0; transition: opacity 1s; }
+    .ch8-text-area.show { opacity: 1; }
+    
+    /* Chapter 9 */
+    #chapter-9 { min-height: calc(var(--vh, 1vh) * 120); position: relative; }
+    
+    .ch9-sky {
+      position: relative; width: min(90vw, 380px); height: min(70vw, 320px); margin: 0 auto;
+    }
+    
+    .ch9-bg-star {
+      position: absolute; width: 2px; height: 2px; border-radius: 50%;
+      background: var(--text-primary); pointer-events: none;
+      animation: twinkle var(--dur, 3s) ease-in-out infinite; opacity: .2;
+    }
+    
+    @keyframes twinkle {
+      0%, 100% { opacity: var(--min-o, .15); }
+      50% { opacity: var(--max-o, .5); }
+    }
+    
+    .ch9-star {
+      width: 12px; height: 12px; border-radius: 50%; background: rgba(232, 224, 212, .5);
+      position: absolute; cursor: pointer; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent; box-shadow: 0 0 6px rgba(200, 169, 110, .08);
+      transition: all .3s; z-index: 10;
+    }
+    
+    .ch9-star.tapped {
+      background: rgba(232, 224, 212, .9); box-shadow: 0 0 12px rgba(200, 169, 110, .3);
+    }
+    
+    .ch9-svg { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+    
+    .ch9-svg line {
+      stroke: var(--gold); stroke-width: .8; opacity: .5;
+      stroke-dasharray: 300; stroke-dashoffset: 300; transition: stroke-dashoffset .6s;
+    }
+    
+    .ch9-svg line.drawn { stroke-dashoffset: 0; }
+    
+    .ch9-text-area {
+      text-align: center; margin-top: 30px; max-width: min(85vw, 500px);
+      margin-left: auto; margin-right: auto;
+    }
+    
+    .ch9-text-block { opacity: 0; transform: translateY(10px); transition: all .8s; margin-bottom: 20px; }
+    .ch9-text-block.show { opacity: 1; transform: translateY(0); }
+    
+    .ch9-hint {
+      font-size: var(--text-xs); color: var(--text-dim); opacity: .2;
+      text-align: center; margin-top: 10px; transition: opacity .5s;
+    }
+    
+    /* Chapter 10 */
+    #chapter-10 { min-height: calc(var(--vh, 1vh) * 120); }
+    
+    .ch10-rose {
+      width: 60px; height: 60px; position: relative; cursor: pointer;
+      touch-action: manipulation; -webkit-tap-highlight-color: transparent; z-index: 10;
+    }
+    
+    .ch10-rose-core {
+      width: 16px; height: 16px; border-radius: 50%; background: var(--petal);
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2;
+    }
+    
+    .ch10-rose-petal {
+      position: absolute; width: 18px; height: 18px; background: var(--petal);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; transform-origin: center center;
+      transition: all 1.2s cubic-bezier(.33, 1, .68, 1); z-index: 1; top: 50%; left: 50%;
+    }
+    
+    .ch10-glow {
+      position: absolute; width: 60px; height: 60px; border-radius: 50%; top: 50%; left: 50%;
+      transform: translate(-50%, -50%); box-shadow: 0 0 30px rgba(232, 224, 212, .15);
+      animation: heartbeatGlow .8s ease-in-out infinite alternate; pointer-events: none;
+    }
+    
+    @keyframes heartbeatGlow {
+      from { box-shadow: 0 0 30px rgba(232, 224, 212, .15); }
+      to { box-shadow: 0 0 40px rgba(232, 224, 212, .3); }
+    }
+    
+    .ch10-sway { animation: roseSway 5s ease-in-out infinite; }
+    
+    @keyframes roseSway {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+    
+    .ch10-hint {
+      font-size: var(--text-xs); color: var(--gold); opacity: .3; margin-top: 20px;
+      animation: hintPulse 2s ease-in-out infinite;
+    }
+    
+    @keyframes hintPulse {
+      0%, 100% { opacity: .2; }
+      50% { opacity: .4; }
+    }
+    
+    .ch10-ring {
+      position: absolute; border-radius: 50%; border: 1px solid var(--gold);
+      pointer-events: none; animation: ringGrow 1.5s ease-out forwards;
+    }
+    
+    @keyframes ringGrow {
+      from { width: 0; height: 0; opacity: .3; }
+      to { width: var(--size, 200px); height: var(--size, 200px); opacity: 0; }
+    }
+    
+    .ch10-reveal { text-align: center; opacity: 0; transition: opacity 1s; }
+    .ch10-reveal.show { opacity: 1; }
+    
+    .ch10-name {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--text-3xl);
+      color: var(--gold); letter-spacing: -.03em; text-shadow: 0 0 40px rgba(200, 169, 110, .4);
+      transform: scale(.5); filter: blur(20px); opacity: 0;
+      transition: all 1s cubic-bezier(.33, 1, .68, 1);
+    }
+    
+    .ch10-name.show { transform: scale(1); filter: blur(0); opacity: 1; }
+    
+    .ch10-credit {
+      font-size: var(--text-sm); color: var(--text-secondary); opacity: 0;
+      transition: opacity .8s; margin-top: 16px;
+    }
+    .ch10-credit.show { opacity: 1; }
+    
+    .ch10-confession {
+      font-weight: 400; font-size: var(--text-base); color: var(--text-primary);
+      opacity: 0; transition: opacity 1s; margin-top: 12px;
+    }
+    .ch10-confession.show { opacity: 1; }
+    
+    .ch10-lantern {
+      position: fixed; border-radius: 50%; background: var(--gold); pointer-events: none;
+      animation: lanternRise var(--dur, 8s) linear forwards;
+      box-shadow: 0 0 8px rgba(200, 169, 110, .4); z-index: 3;
+    }
+    
+    @keyframes lanternRise {
+      0% { opacity: .6; transform: translateY(0) translateX(0); }
+      100% { opacity: 0; transform: translateY(calc(var(--vh, 1vh) * -120)) translateX(var(--dx, 20px)); }
+    }
+    
+    /* Ambient Tap */
+    .ambient-ripple {
+      position: fixed; border-radius: 50%; border: 1px solid rgba(200, 169, 110, .2);
+      pointer-events: none; z-index: 50; animation: ambientRipple .5s ease-out forwards;
+    }
+    
+    @keyframes ambientRipple {
+      from { width: 0; height: 0; opacity: .5; }
+      to { width: 50px; height: 50px; opacity: 0; }
+    }
+    
+    .ambient-particle {
+      position: fixed; width: 2px; height: 2px; border-radius: 50%;
+      background: var(--text-primary); pointer-events: none; z-index: 50;
+      animation: ambientPart .6s ease-out forwards;
+    }
+    
+    @keyframes ambientPart {
+      0% { opacity: .6; transform: translate(0, 0); }
+      100% { opacity: 0; transform: translate(var(--apx), var(--apy)); }
+    }
+    
+    /* Utility */
+    .hidden { display: none !important; }
+    .no-pointer { pointer-events: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Atmospheric Layers -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="light-bleed" aria-hidden="true"></div>
+  
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-circle" id="preloaderCircle">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="39.5"/></svg>
+      <div class="glow"></div>
+    </div>
+    <div class="preloader-text" id="preloaderText"></div>
+  </div>
+  
+  <!-- Progress Tracker -->
+  <div class="progress-track" id="progressTrack">
+    <div class="progress-dot" data-ch="1"></div>
+    <div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-dot" data-ch="2"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="3"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="4"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="5"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="6"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="7"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="8"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="9"></div>
+    <div class="progress-line"></div>
+    <div class="progress-dot" data-ch="10"></div>
+  </div>
+  
+  <!-- Chapter 1: The Door -->
+  <section class="chapter" id="chapter-1">
+    <div class="chapter-content" id="ch1Content">
+      <div class="ch1-dot" id="ch1Dot"></div>
+      <div class="ch1-hint" id="ch1Hint">toque</div>
+      <div class="ch1-reveal" id="ch1Reveal" style="text-align:center;margin-top:0;">
+        <div class="ch1-subtitle" id="ch1Sub"></div>
+        <div class="ch1-title" id="ch1Title"></div>
+      </div>
+      <div class="scroll-cue" id="ch1Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 2: The Garden -->
+  <section class="chapter" id="chapter-2">
+    <div class="chapter-content">
+      <div class="ch2-garden" id="ch2Garden">
+        <div class="ch2-soil"></div>
+        <div class="ch2-seed" data-rose="0" style="left:12%;bottom:20%"></div>
+        <div class="ch2-seed" data-rose="1" style="left:32%;bottom:18%"></div>
+        <div class="ch2-seed" data-rose="2" style="left:50%;bottom:22%"></div>
+        <div class="ch2-seed" data-rose="3" style="left:68%;bottom:16%"></div>
+        <div class="ch2-seed" data-rose="4" style="left:85%;bottom:20%"></div>
+      </div>
+      <div class="ch2-hint" id="ch2Hint">Toque para plantar</div>
+      <div class="ch2-text-area" id="ch2Text">
+        <h2>Rosa Branca</h2>
+        <p id="ch2Poem"></p>
+      </div>
+      <div class="scroll-cue" id="ch2Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 3: The Kitchen -->
+  <section class="chapter" id="chapter-3">
+    <div class="chapter-content" id="ch3Content">
+      <div style="position:relative;width:280px;height:280px;display:flex;align-items:center;justify-content:center" id="ch3Area">
+        <div class="ch3-bowl" id="ch3Bowl"><div class="ch3-bowl-inner" id="ch3Inner"></div></div>
+        <div class="ch3-ingredient" data-idx="0" style="top:10%;left:50%;transform:translateX(-50%);background:var(--petal)"></div>
+        <div class="ch3-ingredient" data-idx="1" style="top:30%;right:5%;background:#5A4232"></div>
+        <div class="ch3-ingredient" data-idx="2" style="bottom:10%;right:15%;background:var(--gold-light)"></div>
+        <div class="ch3-ingredient" data-idx="3" style="bottom:10%;left:15%;background:var(--amber)"></div>
+        <div class="ch3-ingredient" data-idx="4" style="top:30%;left:5%;background:var(--cream)"></div>
+      </div>
+      <div class="ch3-hint" id="ch3Hint">Coloque os ingredientes</div>
+      <div class="ch3-text-area" id="ch3Text">
+        <h2>As mãos que adoçam o mundo</h2>
+        <p id="ch3Poem"></p>
+      </div>
+      <div class="scroll-cue" id="ch3Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 4: The Ocean -->
+  <section class="chapter" id="chapter-4">
+    <div class="ch4-ocean" id="ch4Ocean">
+      <div class="ch4-shore"></div>
+      <div class="ch4-stone" id="ch4Stone" style="top:45%;left:50%;transform:translate(-50%,-50%)"></div>
+      <div class="ch4-hint" id="ch4Hint" style="bottom:25%;left:50%;transform:translateX(-50%)">O mar tá esperando você.</div>
+      <div class="ch4-wave" style="top:40%;--wave-color:var(--ocean-mid);--speed:8s" id="ch4W1"></div>
+      <div class="ch4-wave" style="top:48%;--wave-color:var(--ocean-light);--speed:10s" id="ch4W2"></div>
+      <div class="ch4-wave" style="top:55%;--wave-color:var(--ocean-mid);--speed:7s" id="ch4W3"></div>
+      <div class="ch4-wave" style="top:35%;--wave-color:rgba(232,224,212,.1);--speed:12s" id="ch4W4"></div>
+      <div class="ch4-text-area" id="ch4Text" style="top:15%;left:50%;transform:translateX(-50%);width:min(85vw,500px)">
+        <div class="ch4-title" id="ch4Title"></div>
+        <p></p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Chapter 5: Golden Hour -->
+  <section class="chapter" id="chapter-5">
+    <div class="chapter-content" id="ch5Content">
+      <div class="ch5-sun" id="ch5Sun">
+        <div class="ch5-ray" style="transform:rotate(0deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(45deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(90deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(135deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(180deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(225deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(270deg)"></div>
+        <div class="ch5-ray" style="transform:rotate(315deg)"></div>
+      </div>
+      <div class="ch5-hint" id="ch5Hint">Traga o pôr do sol</div>
+      <div class="ch5-text-area" id="ch5Text">
+        <h2>As ruas da tarde</h2>
+        <p id="ch5Poem"></p>
+      </div>
+      <div class="scroll-cue" id="ch5Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 6: The Mirror -->
+  <section class="chapter" id="chapter-6">
+    <div class="chapter-content">
+      <div class="ch6-cards" id="ch6Cards">
+        <div class="ch6-card" data-card="0">
+          <div class="ch6-card-label">seus olhos</div>
+          <div class="ch6-card-text">
+            <p>Eu ainda não sei a cor certa dos seus olhos.<br>Toda vez que eu olho, parece diferente.<br>Como se eles mudassem com o que você sente.<br><br>E eu poderia ficar tentando descobrir pra sempre.</p>
+          </div>
+        </div>
+        <div class="ch6-card" data-card="1">
+          <div class="ch6-card-label">seu cabelo</div>
+          <div class="ch6-card-text">
+            <p>Ele tem vida própria.<br>E eu acho isso incrível.<br>Porque é exatamente como você —<br>impossível de controlar, impossível de ignorar,<br>bonito de um jeito que não precisa de esforço nenhum.</p>
+          </div>
+        </div>
+        <div class="ch6-card" data-card="2">
+          <div class="ch6-card-label">sua bondade</div>
+          <div class="ch6-card-text">
+            <p>Essa é a parte que mais me pega.<br>Porque beleza, muita gente tem.<br>Mas a forma como você se importa com as pessoas...<br>como você cuida, como você escuta, como você sente...<br><br>Isso é raro.<br>Isso é você.</p>
+          </div>
+        </div>
+      </div>
+      <div class="ch6-final" id="ch6Final">
+        <span data-i="0">Inteira.</span>&nbsp;
+        <span data-i="1">Completa.</span>&nbsp;
+        <span data-i="2">Linda.</span>
+      </div>
+      <div class="scroll-cue" id="ch6Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 7: The Candle -->
+  <section class="chapter" id="chapter-7">
+    <div class="ch7-space" id="ch7Space">
+      <div class="ch7-glow" id="ch7Glow"></div>
+      <div style="position:relative;display:flex;flex-direction:column;align-items:center">
+        <div class="ch7-spark" id="ch7Spark">
+          <div class="ch7-spark-dot" id="ch7SparkDot"></div>
+          <div class="ch7-flame" id="ch7Flame"></div>
+        </div>
+        <div class="ch7-candle-body" id="ch7Body"></div>
+      </div>
+      <div class="ch7-label" id="ch7Label">para sua mãe ❤️</div>
+      <div class="ch7-hint" id="ch7HintText">Acenda</div>
+      <div class="ch7-text-area" id="ch7TextArea"></div>
+      <div class="scroll-cue" id="ch7Scroll" style="margin-top:30px"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 8: The Sunrise -->
+  <section class="chapter" id="chapter-8">
+    <div class="chapter-content" id="ch8Content">
+      <div class="ch8-blocks" id="ch8Blocks">
+        <div class="ch8-block" data-block="0"><span class="ch8-block-text">Eu não sou suficiente</span></div>
+        <div class="ch8-block" data-block="1"><span class="ch8-block-text">Eu não consigo</span></div>
+        <div class="ch8-block" data-block="2"><span class="ch8-block-text">Ninguém se importa</span></div>
+        <div class="ch8-block" data-block="3"><span class="ch8-block-text">Não vai melhorar</span></div>
+        <div class="ch8-block" data-block="4"><span class="ch8-block-text">Eu não sou especial</span></div>
+      </div>
+      <div class="ch8-text-area" id="ch8Text">
+        <p id="ch8Poem"></p>
+      </div>
+      <div class="scroll-cue" id="ch8Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 9: The Constellation -->
+  <section class="chapter" id="chapter-9">
+    <div class="chapter-content">
+      <div class="ch9-sky" id="ch9Sky">
+        <svg class="ch9-svg" id="ch9Svg"></svg>
+      </div>
+      <div class="ch9-hint" id="ch9Hint">Conecte</div>
+      <div class="ch9-text-area" id="ch9TextArea">
+        <div class="ch9-text-block" data-at="3" id="ch9T1">
+          <p>Eu não sei quando foi que você virou a pessoa mais importante da minha vida.</p>
+        </div>
+        <div class="ch9-text-block" data-at="6" id="ch9T2">
+          <p>Não teve um dia específico. Não teve um momento.<br>Foi acontecendo. Aos poucos. Sem pressa.</p>
+        </div>
+        <div class="ch9-text-block" data-at="8" id="ch9T3">
+          <p>Você virou a primeira pessoa que eu quero contar as coisas.<br>A pessoa que eu penso quando algo bom acontece.<br>E quando algo ruim acontece também.</p>
+        </div>
+        <div class="ch9-text-block" data-at="10" id="ch9T4">
+          <p>Você é minha melhor amiga.<br>A melhor que eu já tive.<br>A melhor que eu poderia imaginar.<br><br>E se o mundo inteiro esquecesse de você amanhã —<br>eu não esquecia.<br>Eu nunca vou esquecer.</p>
+        </div>
+      </div>
+      <div class="scroll-cue" id="ch9Scroll"><div class="scroll-chevron"></div></div>
+    </div>
+  </section>
+  
+  <!-- Chapter 10: The Gift -->
+  <section class="chapter" id="chapter-10">
+    <div class="chapter-content" id="ch10Content">
+      <div class="ch10-sway" id="ch10RoseWrap">
+        <div class="ch10-rose" id="ch10Rose">
+          <div class="ch10-glow"></div>
+          <div class="ch10-rose-core"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(0deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(45deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(90deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(135deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(180deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(225deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(270deg) translateY(-12px)"></div>
+          <div class="ch10-rose-petal" style="transform:translate(-50%,-50%) rotate(315deg) translateY(-12px)"></div>
+        </div>
+      </div>
+      <div class="ch10-hint" id="ch10Hint">toque três vezes</div>
+      <div class="ch10-reveal" id="ch10Reveal">
+        <div class="ch10-name" id="ch10Name">Dani 💛</div>
+        <div class="ch10-credit" id="ch10Credit">Feito com amor por Jai.</div>
+        <div class="ch10-confession" id="ch10Confession">Que é completamente apaixonado por você.</div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CDN Scripts -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <script>
+    /* ============================================================
+       INIT & UTILITIES
+       ============================================================ */
+    history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    
+    function setVH() {
+      document.documentElement.style.setProperty('--vh', window.innerHeight * 0.01 + 'px');
+    }
+    setVH();
+    
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(setVH, 250);
+    });
+    
+    function haptic(ms) {
+      try {
+        if (navigator.vibrate) navigator.vibrate(ms);
+      } catch (e) {}
+    }
+    
+    function rand(a, b) {
+      return Math.random() * (b - a) + a;
+    }
+    
+    function randInt(a, b) {
+      return Math.floor(rand(a, b + 1));
+    }
+    
+    const isMobile = matchMedia('(hover:none)').matches || matchMedia('(max-width:768px)').matches;
+    const completedChapters = new Set();
+    
+    /* ============================================================
+       PRELOADER
+       ============================================================ */
+    (function preloader() {
+      const el = document.getElementById('preloader');
+      const circle = document.getElementById('preloaderCircle');
+      const textEl = document.getElementById('preloaderText');
+      const msgs = ['Alguém fez isso pra você...', 'Com calma...', 'Com carinho...', 'Com amor.'];
+      let i = 0;
+      
+      function showMsg() {
+        if (i >= msgs.length) return;
+        textEl.style.opacity = '1';
+        textEl.textContent = msgs[i];
+        
+        if (i < msgs.length - 1) {
+          setTimeout(() => {
+            textEl.style.opacity = '0';
+            setTimeout(() => {
+              i++;
+              showMsg();
+            }, 400);
+          }, 1200);
+        } else {
+          circle.querySelector('.glow').style.opacity = '1';
+          setTimeout(() => {
+            el.classList.add('done');
+            setTimeout(() => {
+              el.remove();
+              initSite();
+            }, 1000);
+          }, 1200);
+        }
+      }
+      
+      setTimeout(() => {
+        circle.classList.add('animate');
+        showMsg();
+      }, 300);
+    })();
+    
+    /* ============================================================
+       SITE INIT (after preloader)
+       ============================================================ */
+    function initSite() {
+      /* Lenis Setup */
+      const lenis = new Lenis({ lerp: 0.08, smoothWheel: true, wheelMultiplier: 1 });
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(t => { lenis.raf(t * 1000) });
+      gsap.ticker.lagSmoothing(0);
+      gsap.registerPlugin(ScrollTrigger);
+      
+      /* Body Background Color Timeline */
+      const colors = [
+        { pos: 0, c: '#0C0A0F' },
+        { pos: .08, c: '#151219' },
+        { pos: .12, c: '#F2EBE0' },
+        { pos: .22, c: '#1E1A24' },
+        { pos: .28, c: '#2A2433' },
+        { pos: .36, c: '#1A2A3A' },
+        { pos: .46, c: '#1E1A24' },
+        { pos: .56, c: '#151219' },
+        { pos: .64, c: '#0C0A0F' },
+        { pos: .72, c: '#0C0A0F' },
+        { pos: .80, c: '#1E1A24' },
+        { pos: .86, c: '#151219' },
+        { pos: .93, c: '#0C0A0F' },
+        { pos: 1, c: '#0C0A0F' }
+      ];
+      
+      const bgTl = gsap.timeline({
+        scrollTrigger: { trigger: 'body', start: 'top top', end: 'bottom bottom', scrub: 0.5 }
+      });
+      
+      for (let i = 1; i < colors.length; i++) {
+        bgTl.to('body', {
+          backgroundColor: colors[i].c,
+          duration: colors[i].pos - colors[i - 1].pos,
+          ease: 'none'
+        }, colors[i - 1].pos);
+      }
+      
+      /* Grain blend mode on light section */
+      const grainEl = document.querySelector('.grain');
+      const vignetteEl = document.querySelector('.vignette');
+      
+      ScrollTrigger.create({
+        trigger: '#chapter-2',
+        start: 'top 80%',
+        end: 'bottom 20%',
+        onEnter: () => {
+          grainEl.style.mixBlendMode = 'multiply';
+          grainEl.style.opacity = '.015';
+          vignetteEl.style.background = 'radial-gradient(ellipse at center, transparent 50%, rgba(60, 50, 40, .15) 100%)';
+        },
+        onLeave: () => {
+          grainEl.style.mixBlendMode = 'overlay';
+          grainEl.style.opacity = '.025';
+          vignetteEl.style.background = 'radial-gradient(ellipse at center, transparent 50%, rgba(12, 10, 15, .4) 100%)';
+        },
+        onEnterBack: () => {
+          grainEl.style.mixBlendMode = 'multiply';
+          grainEl.style.opacity = '.015';
+          vignetteEl.style.background = 'radial-gradient(ellipse at center, transparent 50%, rgba(60, 50, 40, .15) 100%)';
+        },
+        onLeaveBack: () => {
+          grainEl.style.mixBlendMode = 'overlay';
+          grainEl.style.opacity = '.025';
+          vignetteEl.style.background = 'radial-gradient(ellipse at center, transparent 50%, rgba(12, 10, 15, .4) 100%)';
+        }
+      });
+      
+      /* Progress Tracker */
+      const progressDots = document.querySelectorAll('.progress-dot');
+      const progressFill = document.getElementById('progressFill');
+      
+      document.querySelectorAll('.chapter').forEach((ch, i) => {
+        ScrollTrigger.create({
+          trigger: ch,
+          start: 'top center',
+          onEnter: () => { if (progressDots[i]) progressDots[i].classList.add('active'); },
+          onLeaveBack: () => { if (progressDots[i]) progressDots[i].classList.remove('active'); }
+        });
+      });
+      
+      ScrollTrigger.create({
+        trigger: 'body',
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: true,
+        onUpdate: s => {
+          if (progressFill) progressFill.style.height = s.progress * 100 + '%';
+        }
+      });
+      
+      /* Ambient Tap */
+      document.addEventListener('click', e => {
+        if (e.target.closest('.ch1-dot,.ch2-seed,.ch3-ingredient,.ch4-stone,.ch5-sun,.ch6-card,.ch7-spark,.ch8-block,.ch9-star,.ch10-rose')) return;
+        
+        const x = e.clientX, y = e.clientY;
+        const rip = document.createElement('div');
+        rip.className = 'ambient-ripple';
+        rip.style.left = x - 25 + 'px';
+        rip.style.top = y - 25 + 'px';
+        document.body.appendChild(rip);
+        rip.addEventListener('animationend', () => rip.remove());
+        
+        for (let p = 0; p < 4; p++) {
+          const pt = document.createElement('div');
+          pt.className = 'ambient-particle';
+          pt.style.left = x + 'px';
+          pt.style.top = y + 'px';
+          pt.style.setProperty('--apx', rand(-30, 30) + 'px');
+          pt.style.setProperty('--apy', rand(-30, 30) + 'px');
+          document.body.appendChild(pt);
+          pt.addEventListener('animationend', () => pt.remove());
+        }
+      });
+      
+      /* ============================================================
+         CHAPTER 1: THE DOOR
+         ============================================================ */
+      (function ch1() {
+        const dot = document.getElementById('ch1Dot');
+        const hint = document.getElementById('ch1Hint');
+        const reveal = document.getElementById('ch1Reveal');
+        const scroll = document.getElementById('ch1Scroll');
+        const sub = document.getElementById('ch1Sub');
+        const title = document.getElementById('ch1Title');
+        const content = document.getElementById('ch1Content');
+        let taps = 0;
+        
+        dot.addEventListener('click', e => {
+          e.stopPropagation();
+          taps++;
+          haptic(30);
+          
+          const rect = dot.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          
+          if (taps === 1) {
+            hint.style.opacity = '0';
+            createRing(content, cx - content.getBoundingClientRect().left, cy - content.getBoundingClientRect().top, 300);
+            
+            for (let i = 0; i < 4; i++) {
+              const crack = document.createElement('div');
+              crack.className = 'ch1-crack';
+              crack.style.left = cx - content.getBoundingClientRect().left + 'px';
+              crack.style.top = cy - content.getBoundingClientRect().top + 'px';
+              crack.style.transform = 'rotate(' + rand(0, 360) + 'deg)';
+              content.appendChild(crack);
+              setTimeout(() => crack.remove(), 600);
+            }
+            
+            dot.style.background = 'radial-gradient(circle, rgba(200, 169, 110, .5), transparent 70%)';
+            dot.style.width = '50px';
+            dot.style.height = '50px';
+          } else if (taps === 2) {
+            createRing(content, cx - content.getBoundingClientRect().left, cy - content.getBoundingClientRect().top, 500);
+            
+            for (let i = 0; i < 6; i++) {
+              const crack = document.createElement('div');
+              crack.className = 'ch1-crack';
+              crack.style.left = cx - content.getBoundingClientRect().left + 'px';
+              crack.style.top = cy - content.getBoundingClientRect().top + 'px';
+              crack.style.transform = 'rotate(' + rand(0, 360) + 'deg)';
+              crack.style.width = '160px';
+              content.appendChild(crack);
+              setTimeout(() => crack.remove(), 600);
+            }
+            
+            dot.style.animation = 'dotPulse .8s ease-in-out infinite';
+          } else if (taps === 3) {
+            dot.style.display = 'none';
+            
+            // Shatter Effect
+            for (let i = 0; i < 18; i++) {
+              const frag = document.createElement('div');
+              frag.className = 'ch1-fragment';
+              const size = rand(20, 60);
+              frag.style.width = size + 'px';
+              frag.style.height = size + 'px';
+              frag.style.left = rand(10, 90) + '%';
+              frag.style.top = rand(10, 90) + '%';
+              frag.style.setProperty('--tx', rand(-200, 200) + 'px');
+              frag.style.setProperty('--ty', rand(-200, 200) + 'px');
+              frag.style.setProperty('--rot', rand(-180, 180) + 'deg');
+              frag.style.animationDelay = rand(0, .3) + 's';
+              frag.style.clipPath = 'polygon(' + rand(0, 30) + '% ' + rand(0, 30) + '%,' + rand(60, 100) + '% ' + rand(0, 40) + '%,' + rand(50, 100) + '% ' + rand(60, 100) + '%,' + rand(0, 40) + '% ' + rand(50, 100) + '%)';
+              content.appendChild(frag);
+              setTimeout(() => frag.remove(), 1500);
+            }
+            
+            // Particles
+            for (let i = 0; i < 40; i++) {
+              const pt = document.createElement('div');
+              pt.className = 'ch1-particle';
+              pt.style.left = '50%';
+              pt.style.top = '50%';
+              pt.style.setProperty('--dx', rand(-120, 120) + 'px');
+              pt.style.setProperty('--dy', rand(-120, 120) + 'px');
+              pt.style.animationDelay = rand(0, .5) + 's';
+              content.appendChild(pt);
+              setTimeout(() => pt.remove(), 2500);
+            }
+            
+            // Reveal text
+            setTimeout(() => {
+              reveal.classList.add('show');
+              const subText = 'Para alguém que merece ouvir tudo isso.';
+              let si = 0;
+              const subInt = setInterval(() => {
+                if (si < subText.length) {
+                  sub.textContent += subText[si];
+                  si++;
+                } else {
+                  clearInterval(subInt);
+                }
+              }, 40);
+              
+              setTimeout(() => {
+                title.textContent = 'Para você, Dani.';
+                title.style.opacity = '1';
+                title.style.transform = 'scale(1)';
+              }, 1800);
+              
+              setTimeout(() => scroll.classList.add('show'), 4000);
+            }, 1000);
+            
+            completedChapters.add(1);
+          }
+        });
+        
+        function createRing(parent, x, y, size) {
+          const ring = document.createElement('div');
+          ring.className = 'ch1-ring';
+          ring.style.left = x - size / 2 + 'px';
+          ring.style.top = y - size / 2 + 'px';
+          ring.style.width = size + 'px';
+          ring.style.height = size + 'px';
+          parent.appendChild(ring);
+          setTimeout(() => ring.remove(), 800);
+        }
+      })();
+      
+      /* ============================================================
+         CHAPTER 2: THE GARDEN
+         ============================================================ */
+      (function ch2() {
+        const garden = document.getElementById('ch2Garden');
+        const seeds = garden.querySelectorAll('.ch2-seed');
+        const textArea = document.getElementById('ch2Text');
+        const hintEl = document.getElementById('ch2Hint');
+        const scroll = document.getElementById('ch2Scroll');
+        const poemEl = document.getElementById('ch2Poem');
+        let bloomed = 0;
+        
+        const roseData = [
+          { h: 110, tilt: 0, petals: 7, leaves: 1 },
+          { h: 80, tilt: -10, petals: 5, leaves: 0 },
+          { h: 95, tilt: 5, petals: 6, leaves: 2 },
+          { h: 65, tilt: 0, petals: 8, leaves: 1 },
+          { h: 90, tilt: 8, petals: 6, leaves: 1 }
+        ];
+        
+        seeds.forEach(seed => {
+          seed.addEventListener('click', e => {
+            e.stopPropagation();
+            if (seed.classList.contains('planted')) return;
+            
+            seed.classList.add('planted');
+            haptic(30);
+            if (bloomed === 0) hintEl.style.opacity = '0';
+            
+            const idx = parseInt(seed.dataset.rose);
+            const data = roseData[idx];
+            const seedRect = seed.getBoundingClientRect();
+            const gardenRect = garden.getBoundingClientRect();
+            
+            const sx = seedRect.left - gardenRect.left + 15;
+            const sy = gardenRect.height * 0.85;
+            
+            const roseEl = document.createElement('div');
+            roseEl.className = 'ch2-rose';
+            roseEl.style.left = sx + 'px';
+            roseEl.style.bottom = '15%';
+            roseEl.style.transform = 'rotate(' + data.tilt + 'deg)';
+            
+            const stem = document.createElement('div');
+            stem.className = 'ch2-stem';
+            roseEl.appendChild(stem);
+            
+            const bloom = document.createElement('div');
+            bloom.className = 'ch2-bloom';
+            roseEl.insertBefore(bloom, stem);
+            
+            for (let p = 0; p < data.petals; p++) {
+              const petal = document.createElement('div');
+              petal.className = 'ch2-petal';
+              const angle = (360 / data.petals) * p;
+              const dist = rand(6, 10);
+              petal.style.transform = 'rotate(' + angle + 'deg) translateY(-' + dist + 'px)';
+              bloom.appendChild(petal);
+            }
+            
+            for (let l = 0; l < data.leaves; l++) {
+              const leaf = document.createElement('div');
+              leaf.className = 'ch2-leaf';
+              leaf.style.position = 'absolute';
+              leaf.style.bottom = (30 + l * 25) + '%';
+              leaf.style[l % 2 === 0 ? 'left' : 'right'] = '-8px';
+              leaf.style.transform = 'rotate(' + (l % 2 === 0 ? -30 : 30) + 'deg)';
+              roseEl.appendChild(leaf);
+            }
+            
+            garden.appendChild(roseEl);
+            
+            setTimeout(() => { stem.style.height = data.h + 'px'; }, 100);
+            setTimeout(() => { bloom.classList.add('open'); }, 700);
+            
+            // Falling petals
+            setTimeout(() => {
+              for (let f = 0; f < 2; f++) {
+                const fp = document.createElement('div');
+                fp.className = 'falling-petal';
+                fp.style.left = sx + rand(-20, 20) + 'px';
+                fp.style.top = gardenRect.height * 0.85 - data.h + 'px';
+                fp.style.animationDelay = rand(0, 1) + 's';
+                garden.appendChild(fp);
+                setTimeout(() => fp.remove(), 4000);
+              }
+            }, 1200);
+            
+            bloomed++;
+            if (bloomed === 5) {
+              setTimeout(() => {
+                const poem = `A rosa branca não precisa gritar pra ser notada.Ela só existe. E tudo ao redor muda.O ar fica mais leve. A luz fica mais bonita.É assim que é estar perto de você.Você muda tudo sem perceber.Você é a rosa branca que eu nunca vou parar de admirar.`;
+                typeWriter(poemEl, poem, 35);
+                textArea.classList.add('show');
+                setTimeout(() => scroll.classList.add('show'), 4000);
+                completedChapters.add(2);
+              }, 1500);
+            }
+          });
+        });
+      })();
+      
+      /* ============================================================
+         CHAPTER 3: THE KITCHEN
+         ============================================================ */
+      (function ch3() {
+        const area = document.getElementById('ch3Area');
+        const bowl = document.getElementById('ch3Bowl');
+        const inner = document.getElementById('ch3Inner');
+        const ingredients = area.querySelectorAll('.ch3-ingredient');
+        const textArea = document.getElementById('ch3Text');
+        const hintEl = document.getElementById('ch3Hint');
+        const scroll = document.getElementById('ch3Scroll');
+        const poemEl = document.getElementById('ch3Poem');
+        let added = 0;
+        
+        const innerColors = ['#5A4A3A', '#4A3A2A', '#3E2E1E', '#4A3828', '#3A2818'];
+        
+        ingredients.forEach(ing => {
+          ing.addEventListener('click', e => {
+            e.stopPropagation();
+            if (ing.classList.contains('used')) return;
+            haptic(30);
+            if (added === 0) hintEl.style.opacity = '0';
+            
+            const bowlRect = bowl.getBoundingClientRect();
+            const ingRect = ing.getBoundingClientRect();
+            
+            const tx = bowlRect.left + bowlRect.width / 2 - ingRect.left - 15;
+            const ty = bowlRect.top + bowlRect.height / 2 - ingRect.top - 15;
+            
+            ing.style.setProperty('--tx', tx + 'px');
+            ing.style.setProperty('--ty', ty + 'px');
+            ing.classList.add('used');
+            
+            // Splash Effect
+            setTimeout(() => {
+              for (let s = 0; s < 3; s++) {
+                const sp = document.createElement('div');
+                sp.className = 'ch3-splash';
+                sp.style.left = bowlRect.width / 2 + rand(-20, 20) - 4 + 'px';
+                sp.style.top = bowlRect.height / 2 - 4 + 'px';
+                sp.style.animationDelay = rand(0, .15) + 's';
+                bowl.appendChild(sp);
+                setTimeout(() => sp.remove(), 500);
+              }
+            }, 500);
+            
+            added++;
+            inner.style.background = `radial-gradient(circle at 40% 35%, ${innerColors[added - 1]}, ${innerColors[Math.min(added, 4)]})`;
+            
+            if (added >= 5) {
+              setTimeout(() => {
+                bowl.style.transform = 'scale(.5)';
+                bowl.style.opacity = '.3';
+                setTimeout(() => {
+                  bowl.style.display = 'none';
+                  showBrigadeiros();
+                }, 600);
+              }, 800);
+            }
+          });
+        });
+        
+        function showBrigadeiros() {
+          const positions = [
+            { x: -35, y: -35 }, { x: 35, y: -35 }, { x: 50, y: 10 },
+            { x: 20, y: 45 }, { x: -25, y: 45 }, { x: -50, y: 10 }
+          ];
+          
+          const svgNS = 'http://www.w3.org/2000/svg';
+          const svg = document.createElementNS(svgNS, 'svg');
+          svg.setAttribute('width', '280');
+          svg.setAttribute('height', '280');
+          svg.style.cssText = 'position:absolute;inset:0;pointer-events:none;z-index:1';
+          area.appendChild(svg);
+          
+          positions.forEach((p, i) => {
+            const brig = document.createElement('div');
+            brig.className = 'ch3-brigadeiro';
+            brig.style.left = 'calc(50% + ' + p.x + 'px - 14px)';
+            brig.style.top = 'calc(50% + ' + p.y + 'px - 14px)';
+            brig.style.animationDelay = i * .1 + 's';
+            
+            // Sprinkles
+            for (let s = 0; s < 6; s++) {
+              const sp = document.createElement('div');
+              sp.className = 'ch3-sprinkle';
+              sp.style.left = rand(4, 20) + 'px';
+              sp.style.top = rand(4, 20) + 'px';
+              brig.appendChild(sp);
+            }
+            
+            area.appendChild(brig);
+            setTimeout(() => brig.classList.add('show'), 100 + i * 100);
+            
+            if (i > 0) {
+              const prev = positions[i - 1];
+              const line = document.createElementNS(svgNS, 'line');
+              line.setAttribute('x1', 140 + prev.x);
+              line.setAttribute('y1', 140 + prev.y);
+              line.setAttribute('x2', 140 + p.x);
+              line.setAttribute('y2', 140 + p.y);
+              line.classList.add('ch3-line');
+              svg.appendChild(line);
+              setTimeout(() => line.classList.add('drawn'), 600 + i * 100);
+            }
+          });
+          
+          // Close constellation
+          const lastLine = document.createElementNS(svgNS, 'line');
+          lastLine.setAttribute('x1', 140 + positions[5].x);
+          lastLine.setAttribute('y1', 140 + positions[5].y);
+          lastLine.setAttribute('x2', 140 + positions[0].x);
+          lastLine.setAttribute('y2', 140 + positions[0].y);
+          lastLine.classList.add('ch3-line');
+          svg.appendChild(lastLine);
+          setTimeout(() => lastLine.classList.add('drawn'), 1200);
+          
+          setTimeout(() => {
+            const poem = `Cada brigadeiro que você faz carrega um pedaço de quem você é.Tem gente que cozinha. Você transforma.Açúcar vira arte. Chocolate vira abraço.Quem prova não tá só comendo — tá sentindo.Sentindo o carinho que você coloca em cada detalhe.Você não faz doces, Dani.Você faz as pessoas sorrirem sem perceber.`;
+            poemEl.innerHTML = poem.replace(/\n/g, '<br>');
+            textArea.classList.add('show');
+            setTimeout(() => scroll.classList.add('show'), 3000);
+            completedChapters.add(3);
+          }, 1500);
+        }
+      })();
+      
+      /* ============================================================
+         CHAPTER 4: THE OCEAN
+         ============================================================ */
+      (function ch4() {
+        const ocean = document.getElementById('ch4Ocean');
+        const hintEl = document.getElementById('ch4Hint');
+        const textArea = document.getElementById('ch4Text');
+        const title = document.getElementById('ch4Title');
+        
+        const waves = [
+          document.getElementById('ch4W1'),
+          document.getElementById('ch4W2'),
+          document.getElementById('ch4W3'),
+          document.getElementById('ch4W4')
+        ];
+        
+        let taps = 0;
+        const stonePositions = [
+          { top: '45%', left: '50%' },
+          { top: '38%', left: '35%' },
+          { top: '50%', left: '65%' }
+        ];
+        
+        let currentStone = document.getElementById('ch4Stone');
+        
+        function tapStone(e) {
+          e.stopPropagation();
+          taps++;
+          haptic(30);
+          
+          const rect = currentStone.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const oRect = ocean.getBoundingClientRect();
+          const rx = cx - oRect.left;
+          const ry = cy - oRect.top;
+          
+          currentStone.style.transform = 'scale(0)';
+          setTimeout(() => currentStone.remove(), 300);
+          
+          if (taps === 1) hintEl.style.opacity = '0';
+          
+          // Ripples
+          for (let r = 0; r < 3; r++) {
+            const rip = document.createElement('div');
+            rip.className = 'ch4-ripple';
+            const size = 100 + r * 100;
+            rip.style.setProperty('--size', size + 'px');
+            rip.style.setProperty('--dur', (1 + r * .2) + 's');
+            rip.style.left = rx - size / 2 + 'px';
+            rip.style.top = ry - size / 2 + 'px';
+            rip.style.animationDelay = r * .2 + 's';
+            ocean.appendChild(rip);
+            setTimeout(() => rip.remove(), 2000);
+          }
+          
+          // Show waves
+          if (taps === 1) { waves[0].classList.add('show'); }
+          if (taps === 2) {
+            waves[1].classList.add('show');
+            title.textContent = 'Recife';
+            title.style.opacity = '1';
+          }
+          
+          if (taps === 3) {
+            waves[2].classList.add('show');
+            waves[3].classList.add('show');
+            
+            // Spray
+            for (let s = 0; s < 15; s++) {
+              const sp = document.createElement('div');
+              sp.className = 'ch4-spray';
+              sp.style.left = rand(10, 90) + '%';
+              sp.style.top = rand(35, 60) + '%';
+              sp.style.animationDelay = rand(0, 2) + 's';
+              sp.style.animationDuration = rand(1.5, 3) + 's';
+              ocean.appendChild(sp);
+            }
+            
+            const poem = `Tem cidades que a gente mora.E tem cidades que moram na gente.Recife tá em você — no seu jeito de falar, de andar, de sentir.No sal da sua pele. No vento que você carrega.Eu nunca vi o mar pelos seus olhos,mas tenho certeza de que ele fica mais bonito assim.`;
+            textArea.querySelector('p').innerHTML = poem.replace(/\n/g, '<br>');
+            textArea.classList.add('show');
+            completedChapters.add(4);
+            return;
+          }
+          
+          // Next stone
+          if (taps < 3) {
+            const nextStone = document.createElement('div');
+            nextStone.className = 'ch4-stone';
+            nextStone.style.top = stonePositions[taps].top;
+            nextStone.style.left = stonePositions[taps].left;
+            nextStone.style.transform = 'translate(-50%,-50%)';
+            nextStone.style.opacity = '0';
+            ocean.appendChild(nextStone);
+            setTimeout(() => {
+              nextStone.style.opacity = '.5';
+              nextStone.style.transition = 'opacity .5s';
+            }, 100);
+            nextStone.addEventListener('click', tapStone);
+            currentStone = nextStone;
+          }
+        }
+        
+        currentStone.addEventListener('click', tapStone);
+      })();
+      
+      /* ============================================================
+         CHAPTER 5: GOLDEN HOUR (Press & Hold)
+         ============================================================ */
+      (function ch5() {
+        const sun = document.getElementById('ch5Sun');
+        const rays = sun.querySelectorAll('.ch5-ray');
+        const hintEl = document.getElementById('ch5Hint');
+        const textArea = document.getElementById('ch5Text');
+        const scroll = document.getElementById('ch5Scroll');
+        const poemEl = document.getElementById('ch5Poem');
+        const content = document.getElementById('ch5Content');
+        
+        let holding = false, holdStart = 0, holdAF = null, completed = false;
+        
+        function startHold(e) {
+          if (completed) return;
+          e.preventDefault();
+          e.stopPropagation();
+          holding = true;
+          holdStart = Date.now();
+          hintEl.style.opacity = '0';
+          requestAnimationFrame(updateHold);
+        }
+        
+        function endHold() {
+          holding = false;
+          cancelAnimationFrame(holdAF);
+        }
+        
+        function updateHold() {
+          if (!holding) return;
+          const elapsed = (Date.now() - holdStart) / 1000;
+          const p = Math.min(elapsed / 3, 1);
+          
+          // Sun brightness
+          sun.style.background = `radial-gradient(circle, rgba(232, 213, 163, ${.05 + p * .75}), transparent 70%)`;
+          sun.style.transform = `scale(${1 + p * .15})`;
+          sun.style.boxShadow = `0 0 ${40 * p}px rgba(200, 169, 110, ${p * .3}), 0 0 ${80 * p}px rgba(166, 124, 82, ${p * .15})`;
+          
+          // Rays
+          rays.forEach(r => { r.style.width = p * 100 + 'px'; });
+          
+          if (elapsed >= 3 && !completed) {
+            completed = true;
+            holding = false;
+            haptic(50);
+            
+            // Dust particles
+            for (let d = 0; d < 20; d++) {
+              const dust = document.createElement('div');
+              dust.className = 'ch5-dust';
+              dust.style.left = rand(10, 90) + '%';
+              dust.style.top = rand(20, 70) + '%';
+              dust.style.setProperty('--dir', Math.random() > .5 ? '1' : '-1');
+              dust.style.animationDelay = rand(0, 2) + 's';
+              dust.style.opacity = '.4';
+              content.appendChild(dust);
+            }
+            
+            const poem = `Sabe aquele momento do dia em que o sol resolve pintar tudo de dourado?Quando as ruas ficam quietas e o céu parece que tá pegando fogo — mas de um jeito bonito?Eu penso em você nessa hora.Não sei por quê.Talvez porque você combina com esse horário.Com essa luz.Com essa sensação de que o dia valeu a pena.`;
+            poemEl.innerHTML = poem.replace(/\n/g, '<br>');
+            textArea.classList.add('show');
+            setTimeout(() => scroll.classList.add('show'), 3000);
+            completedChapters.add(5);
+            return;
+          }
+          holdAF = requestAnimationFrame(updateHold);
+        }
+        
+        sun.addEventListener('mousedown', startHold);
+        sun.addEventListener('touchstart', startHold, { passive: false });
+        sun.addEventListener('mouseup', endHold);
+        sun.addEventListener('mouseleave', endHold);
+        sun.addEventListener('touchend', endHold);
+        sun.addEventListener('touchcancel', endHold);
+        
+        // Fallback hint
+        setTimeout(() => {
+          if (!completed && hintEl.style.opacity !== '0') {
+            hintEl.textContent = 'Segure o sol';
+            hintEl.style.opacity = '.35';
+          }
+        }, 5000);
+      })();
+      
+      /* ============================================================
+         CHAPTER 6: THE MIRROR
+         ============================================================ */
+      (function ch6() {
+        const cards = document.querySelectorAll('.ch6-card');
+        const finalEl = document.getElementById('ch6Final');
+        const scroll = document.getElementById('ch6Scroll');
+        let opened = 0;
+        
+        cards.forEach(card => {
+          card.addEventListener('click', e => {
+            e.stopPropagation();
+            if (card.classList.contains('open')) return;
+            
+            haptic(30);
+            card.classList.add('open');
+            opened++;
+            
+            if (opened === 3) {
+              setTimeout(() => {
+                finalEl.classList.add('show');
+                finalEl.querySelectorAll('span').forEach((sp, i) => {
+                  setTimeout(() => sp.classList.add('show'), i * 500);
+                });
+                setTimeout(() => scroll.classList.add('show'), 2500);
+                completedChapters.add(6);
+              }, 800);
+            }
+          });
+        });
+      })();
+      
+      /* ============================================================
+         CHAPTER 7: THE CANDLE — Mom Tribute
+         ============================================================ */
+      (function ch7() {
+        const spark = document.getElementById('ch7Spark');
+        const sparkDot = document.getElementById('ch7SparkDot');
+        const flame = document.getElementById('ch7Flame');
+        const body = document.getElementById('ch7Body');
+        const glow = document.getElementById('ch7Glow');
+        const label = document.getElementById('ch7Label');
+        const hintEl = document.getElementById('ch7HintText');
+        const textArea = document.getElementById('ch7TextArea');
+        const scroll = document.getElementById('ch7Scroll');
+        let taps = 0;
+        
+        ScrollTrigger.create({
+          trigger: '#chapter-7',
+          start: 'top 60%',
+          once: true,
+          onEnter: () => { setTimeout(() => { sparkDot.style.opacity = '1'; }, 2000); }
+        });
+        
+        spark.addEventListener('click', e => {
+          e.stopPropagation();
+          taps++;
+          
+          if (taps === 1) {
+            haptic(20);
+            hintEl.style.opacity = '0';
+            sparkDot.style.width = '5px';
+            sparkDot.style.height = '5px';
+            sparkDot.style.background = 'var(--gold-light)';
+            body.style.height = '35px';
+            body.style.opacity = '.5';
+            
+            // Embers
+            for (let i = 0; i < 4; i++) {
+              const em = document.createElement('div');
+              em.className = 'ch1-particle';
+              em.style.left = '50%';
+              em.style.top = '-10px';
+              em.style.background = 'var(--gold)';
+              em.style.setProperty('--dx', rand(-15, 15) + 'px');
+              em.style.setProperty('--dy', rand(-40, -20) + 'px');
+              em.style.animationDelay = rand(0, .3) + 's';
+              spark.appendChild(em);
+              setTimeout(() => em.remove(), 2000);
+            }
+          } else if (taps === 2) {
+            haptic(30);
+            sparkDot.style.display = 'none';
+            flame.style.width = '8px';
+            flame.style.height = '15px';
+            flame.classList.add('lit');
+            body.style.opacity = '1';
+            glow.style.width = '150px';
+            glow.style.height = '150px';
+            spark.style.boxShadow = '0 0 20px rgba(200, 169, 110, .15)';
+          } else if (taps === 3) {
+            haptic(40);
+            flame.style.width = '12px';
+            flame.style.height = '25px';
+            glow.style.width = '300px';
+            glow.style.height = '300px';
+            spark.style.boxShadow = '0 0 40px rgba(200, 169, 110, .2), 0 0 80px rgba(166, 124, 82, .1), 0 0 120px rgba(184, 147, 122, .05)';
+            label.style.opacity = '1';
+            
+            // Text sequence
+            const lines = [
+              { t: 'Eu sei que tem uma saudade que não cabe em palavra nenhuma.', d: 1500, cls: '' },
+              { t: 'Eu sei que tem dias que pesam mais.', d: 1500, cls: '' },
+              { t: 'Que você sente falta da voz dela. Do abraço. Do jeito que ela te olhava.', d: 2000, cls: '' },
+              { t: 'Mas eu preciso te dizer uma coisa.', d: 1500, cls: '' },
+              { t: 'Ela não foi embora.', d: 2000, cls: 'emphasis' },
+              { t: 'Ela tá em você.', d: 1000, cls: '' },
+              { t: 'No jeito que você sorri.', d: 800, cls: '' },
+              { t: 'No carinho que você coloca nos seus doces.', d: 800, cls: '' },
+              { t: 'Na forma como você cuida de quem você ama.', d: 1500, cls: '' },
+              { t: 'Cada vez que você acorda e escolhe continuar —', d: 500, cls: '' },
+              { t: 'mesmo quando tudo parece difícil demais —', d: 500, cls: '' },
+              { t: 'ela tá ali. Do seu lado. Sentindo orgulho.', d: 2000, cls: '' },
+              { t: 'Porque a filha que ela criou... é extraordinária.', d: 3000, cls: 'final' }
+            ];
+            
+            let delay = 1500;
+            lines.forEach(line => {
+              const el = document.createElement('div');
+              el.className = 'ch7-line' + (line.cls ? ' ' + line.cls : '');
+              el.textContent = line.t;
+              textArea.appendChild(el);
+              setTimeout(() => el.classList.add('show'), delay);
+              delay += 1000 + line.d;
+            });
+            
+            // After all text: heartbeat glow
+            setTimeout(() => {
+              glow.style.animation = 'heartbeatGlow 1.5s ease-in-out 2';
+              setTimeout(() => {
+                scroll.classList.add('show');
+                completedChapters.add(7);
+              }, 5000);
+            }, delay);
+          }
+        });
+      })();
+      
+      /* ============================================================
+         CHAPTER 8: THE SUNRISE — Empowerment
+         ============================================================ */
+      (function ch8() {
+        const blocks = document.querySelectorAll('.ch8-block');
+        const textArea = document.getElementById('ch8Text');
+        const poemEl = document.getElementById('ch8Poem');
+        const scroll = document.getElementById('ch8Scroll');
+        const content = document.getElementById('ch8Content');
+        let shattered = 0;
+        
+        const truths = [
+          'Você é MAIS do que suficiente.',
+          'Você pode. Você sempre pôde.',
+          'Eu me importo. Muito.',
+          'Vai sim. E vai ser bonito.',
+          'Você é rara. Uma vez só.'
+        ];
+        
+        blocks.forEach((block, idx) => {
+          block.addEventListener('click', e => {
+            e.stopPropagation();
+            if (block.classList.contains('shattered')) return;
+            haptic(50);
+            block.classList.add('cracked');
+            
+            setTimeout(() => {
+              block.classList.add('shattered');
+              block.style.overflow = 'visible';
+              block.querySelector('.ch8-block-text').style.display = 'none';
+              
+              // Fragments
+              const rect = block.getBoundingClientRect();
+              const pRect = content.getBoundingClientRect();
+              
+              for (let f = 0; f < 7; f++) {
+                const frag = document.createElement('div');
+                frag.className = 'ch8-fragment';
+                frag.style.width = rand(10, 30) + 'px';
+                frag.style.height = rand(10, 25) + 'px';
+                frag.style.left = rect.left - pRect.left + rand(0, rect.width) + 'px';
+                frag.style.top = rect.top - pRect.top + rand(0, rect.height) + 'px';
+                frag.style.setProperty('--tx', rand(-120, 120) + 'px');
+                frag.style.setProperty('--ty', rand(20, 80) + 'px');
+                frag.style.setProperty('--rot', rand(-180, 180) + 'deg');
+                content.appendChild(frag);
+                setTimeout(() => frag.remove(), 1000);
+              }
+              
+              // Gold burst
+              for (let b = 0; b < 15; b++) {
+                const burst = document.createElement('div');
+                burst.className = 'ch8-burst';
+                burst.style.left = rect.left - pRect.left + rect.width / 2 + 'px';
+                burst.style.top = rect.top - pRect.top + rect.height / 2 + 'px';
+                burst.style.setProperty('--bx', rand(-80, 80) + 'px');
+                burst.style.setProperty('--by', rand(-80, 80) + 'px');
+                burst.style.animationDelay = rand(0, .2) + 's';
+                content.appendChild(burst);
+                setTimeout(() => burst.remove(), 1000);
+              }
+              
+              // Truth text
+              block.style.background = 'transparent';
+              block.style.border = 'none';
+              block.style.boxShadow = 'none';
+              const truth = document.createElement('div');
+              truth.className = 'ch8-truth';
+              truth.textContent = truths[idx];
+              block.appendChild(truth);
+              setTimeout(() => truth.classList.add('show'), 100);
+              
+              shattered++;
+              if (shattered === 5) {
+                setTimeout(() => {
+                  const poem = `Eu sei que a vida não tem sido fácil.Eu sei que tem dias que você duvida de tudo.Mas eu conheço você.E quem é como você não fica no escuro pra sempre.O seu melhor capítulo ainda não foi escrito.Mas ele tá vindo.E vai ser lindo.`;
+                  poemEl.innerHTML = poem.replace(/\n/g, '<br>');
+                  textArea.classList.add('show');
+                  setTimeout(() => scroll.classList.add('show'), 3000);
+                  completedChapters.add(8);
+                }, 1200);
+              }
+            }, 200);
+          });
+        });
+      })();
+      
+      /* ============================================================
+         CHAPTER 9: THE CONSTELLATION
+         ============================================================ */
+      (function ch9() {
+        const sky = document.getElementById('ch9Sky');
+        const svg = document.getElementById('ch9Svg');
+        const hintEl = document.getElementById('ch9Hint');
+        const scroll = document.getElementById('ch9Scroll');
+        const svgNS = 'http://www.w3.org/2000/svg';
+        let tappedStars = [];
+        let starCount = 0;
+        
+        // Background stars
+        for (let i = 0; i < 35; i++) {
+          const s = document.createElement('div');
+          s.className = 'ch9-bg-star';
+          s.style.left = rand(0, 100) + '%';
+          s.style.top = rand(0, 100) + '%';
+          s.style.setProperty('--dur', rand(2, 5) + 's');
+          s.style.setProperty('--min-o', rand(.1, .2));
+          s.style.setProperty('--max-o', rand(.4, .6));
+          s.style.animationDelay = rand(0, 3) + 's';
+          sky.appendChild(s);
+        }
+        
+        // Interactive stars
+        const starPositions = [
+          { x: 15, y: 20 }, { x: 35, y: 10 }, { x: 55, y: 25 }, { x: 78, y: 15 }, { x: 88, y: 35 },
+          { x: 70, y: 55 }, { x: 45, y: 50 }, { x: 20, y: 60 }, { x: 30, y: 80 }, { x: 65, y: 78 }
+        ];
+        
+        starPositions.forEach((pos, i) => {
+          const star = document.createElement('div');
+          star.className = 'ch9-star';
+          star.style.left = pos.x + '%';
+          star.style.top = pos.y + '%';
+          star.dataset.idx = i;
+          sky.appendChild(star);
+          
+          star.addEventListener('click', e => {
+            e.stopPropagation();
+            if (star.classList.contains('tapped')) return;
+            
+            haptic(30);
+            star.classList.add('tapped');
+            if (starCount === 0) hintEl.style.opacity = '0';
+            
+            tappedStars.push({ x: pos.x, y: pos.y });
+            starCount++;
+            
+            // Draw line to previous
+            if (tappedStars.length > 1) {
+              const prev = tappedStars[tappedStars.length - 2];
+              const curr = tappedStars[tappedStars.length - 1];
+              const line = document.createElementNS(svgNS, 'line');
+              const w = sky.offsetWidth, h = sky.offsetHeight;
+              
+              line.setAttribute('x1', prev.x / 100 * w);
+              line.setAttribute('y1', prev.y / 100 * h);
+              line.setAttribute('x2', curr.x / 100 * w);
+              line.setAttribute('y2', curr.y / 100 * h);
+              line.classList.add('ch9-line');
+              svg.setAttribute('width', w);
+              svg.setAttribute('height', h);
+              svg.appendChild(line);
+              setTimeout(() => line.classList.add('drawn'), 50);
+            }
+            
+            // Text reveals
+            const textBlocks = [
+              { at: 3, el: document.getElementById('ch9T1') },
+              { at: 6, el: document.getElementById('ch9T2') },
+              { at: 8, el: document.getElementById('ch9T3') },
+              { at: 10, el: document.getElementById('ch9T4') }
+            ];
+            
+            textBlocks.forEach(tb => {
+              if (starCount >= tb.at && !tb.el.classList.contains('show')) {
+                tb.el.classList.add('show');
+              }
+            });
+            
+            if (starCount === 10) {
+              // Close constellation
+              if (tappedStars.length >= 2) {
+                const first = tappedStars[0];
+                const last = tappedStars[tappedStars.length - 1];
+                const line = document.createElementNS(svgNS, 'line');
+                const w = sky.offsetWidth, h = sky.offsetHeight;
+                
+                line.setAttribute('x1', last.x / 100 * w);
+                line.setAttribute('y1', last.y / 100 * h);
+                line.setAttribute('x2', first.x / 100 * w);
+                line.setAttribute('y2', first.y / 100 * h);
+                line.classList.add('ch9-line');
+                svg.appendChild(line);
+                setTimeout(() => line.classList.add('drawn'), 200);
+              }
+              
+              setTimeout(() => {
+                scroll.classList.add('show');
+                completedChapters.add(9);
+              }, 2000);
+            }
+          });
+        });
+      })();
+      
+      /* ============================================================
+         CHAPTER 10: THE GIFT — Final Easter Egg
+         ============================================================ */
+      (function ch10() {
+        const rose = document.getElementById('ch10Rose');
+        const petals = rose.querySelectorAll('.ch10-rose-petal');
+        const hintEl = document.getElementById('ch10Hint');
+        const reveal = document.getElementById('ch10Reveal');
+        const name = document.getElementById('ch10Name');
+        const credit = document.getElementById('ch10Credit');
+        const confession = document.getElementById('ch10Confession');
+        const content = document.getElementById('ch10Content');
+        let taps = 0, lastTap = 0;
+        
+        rose.addEventListener('click', e => {
+          e.stopPropagation();
+          const now = Date.now();
+          if (now - lastTap > 3000 && taps > 0) {
+            taps = 0;
+            resetRose();
+          }
+          lastTap = now;
+          taps++;
+          
+          if (taps === 1) {
+            haptic(30);
+            rose.querySelector('.ch10-glow').style.boxShadow = '0 0 45px rgba(232, 224, 212, .25)';
+            petals.forEach((p, i) => {
+              if (i < 4) p.style.transform = p.style.transform.replace('translateY(-12px)', 'translateY(-15px)');
+            });
+            hintEl.style.opacity = '.4';
+          } else if (taps === 2) {
+            haptic(40);
+            petals.forEach(p => {
+              p.style.boxShadow = '0 0 4px rgba(200, 169, 110, .3)';
+              p.style.borderColor = 'rgba(200, 169, 110, .2)';
+            });
+            rose.querySelector('.ch10-glow').style.animationDuration = '.5s';
+            hintEl.textContent = 'mais uma vez...';
+            createRing10(content, 1.5);
+          } else if (taps === 3) {
+            haptic(80);
+            hintEl.style.display = 'none';
+            document.getElementById('ch10RoseWrap').style.animation = 'none';
+            
+            // Explode petals
+            petals.forEach((p, i) => {
+              const angle = (360 / petals.length) * i;
+              const dist = rand(80, 150);
+              const tx = Math.cos(angle * Math.PI / 180) * dist;
+              const ty = Math.sin(angle * Math.PI / 180) * dist;
+              
+              p.style.transition = 'all 1.2s cubic-bezier(.33, 1, .68, 1)';
+              p.style.transform = `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px)) rotate(${rand(30, 180)}deg)`;
+              p.style.background = 'var(--gold)';
+              p.style.opacity = '0';
+            });
+            
+            rose.querySelector('.ch10-rose-core').style.opacity = '0';
+            rose.querySelector('.ch10-glow').style.opacity = '0';
+            rose.style.pointerEvents = 'none';
+            
+            // Rings and Bursts
+            createRing10(content, 2);
+            createRing10(content, 3);
+            
+            for (let i = 0; i < 40; i++) {
+              const pt = document.createElement('div');
+              pt.className = 'ch8-burst';
+              pt.style.left = '50%';
+              pt.style.top = '40%';
+              pt.style.background = Math.random() > .5 ? 'var(--gold)' : 'var(--amber)';
+              pt.style.setProperty('--bx', rand(-150, 150) + 'px');
+              pt.style.setProperty('--by', rand(-150, 100) + 'px');
+              pt.style.animationDelay = rand(0, .4) + 's';
+              content.appendChild(pt);
+              setTimeout(() => pt.remove(), 1200);
+            }
+            
+            // Reveal Final Messages
+            setTimeout(() => {
+              reveal.classList.add('show');
+              name.classList.add('show');
+            }, 1200);
+            
+            setTimeout(() => { credit.classList.add('show'); }, 2500);
+            setTimeout(() => { confession.classList.add('show'); }, 4000);
+            
+            // Flying Lanterns
+            setTimeout(() => {
+              let lanternInt = setInterval(() => {
+                const l = document.createElement('div');
+                l.className = 'ch10-lantern';
+                const size = rand(5, 12);
+                l.style.width = size + 'px';
+                l.style.height = size + 'px';
+                l.style.left = rand(10, 90) + '%';
+                l.style.bottom = '-20px';
+                l.style.setProperty('--dur', rand(5, 12) + 's');
+                l.style.setProperty('--dx', rand(-40, 40) + 'px');
+                document.body.appendChild(l);
+                l.addEventListener('animationend', () => l.remove());
+              }, 400);
+              
+              setTimeout(() => clearInterval(lanternInt), 30000);
+              completedChapters.add(10);
+            }, 5000);
+          }
+        });
+        
+        function resetRose() {
+          petals.forEach((p, i) => {
+            const angle = (360 / petals.length) * i;
+            p.style.transition = 'all .5s';
+            p.style.transform = `translate(-50%, -50%) rotate(${angle}deg) translateY(-12px)`;
+            p.style.boxShadow = 'none';
+            p.style.background = 'var(--petal)';
+            p.style.opacity = '1';
+          });
+          
+          rose.querySelector('.ch10-glow').style.boxShadow = '0 0 30px rgba(232, 224, 212, .15)';
+          rose.querySelector('.ch10-glow').style.animationDuration = '.8s';
+          hintEl.textContent = 'toque três vezes';
+          hintEl.style.opacity = '.3';
+          hintEl.style.display = '';
+        }
+        
+        function createRing10(parent, scale) {
+          const ring = document.createElement('div');
+          ring.className = 'ch10-ring';
+          ring.style.left = '50%';
+          ring.style.top = '40%';
+          ring.style.marginLeft = -(scale * 100) + 'px';
+          ring.style.marginTop = -(scale * 100) + 'px';
+          ring.style.setProperty('--size', scale * 200 + 'px');
+          parent.appendChild(ring);
+          setTimeout(() => ring.remove(), 2000);
+        }
+      })();
+      
+      /* ============================================================
+         TYPEWRITER UTILITY
+         ============================================================ */
+      function typeWriter(el, text, speed) {
+        let i = 0;
+        el.innerHTML = '';
+        function type() {
+          if (i < text.length) {
+            if (text[i] === '\n') {
+              el.innerHTML += '<br>';
+            } else {
+              el.innerHTML += text[i];
+            }
+            i++;
+            setTimeout(type, speed);
+          }
+        }
+        type();
+      }
+      
+    } /* end initSite */
+  </script>
+</body>
+</html>
